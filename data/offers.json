@@ -4,7 +4,7 @@
   "locale": "en-US",
   "language": "en",
   "currency": "USD",
-  "generated_at": "2026-12-23T12:51:44Z",
+  "generated_at": "2026-12-23T22:23:57Z",
   "fields": [
     "title",
     "price",
@@ -52,7 +52,7 @@
       "affiliate": "",
       "offer_count": 2,
       "min_price": 2.89,
-      "max_price": 8.99,
+      "max_price": 5.99,
       "currency": "USD"
     },
     {
@@ -74,7 +74,7 @@
       "summary": "Need a powerful cloud server without the hefty price tag? DigitalOcean has got you covered. Enjoy exceptional performance and flexibility at unbeatable prices.",
       "offer_url": "https://www.digitalocean.com/pricing",
       "source_url": "https://www.digitalocean.com/pricing",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "price": 4.0,
       "currency": "USD",
       "price_period": "month",
@@ -87,7 +87,7 @@
       "summary": "Get 40% off all hosting plans & add-ons for 3 months plus unlimited free migrations with the Cloudways year-end web hosting deal. Use code WELCOME27 at sign up.",
       "offer_url": "https://www.cloudways.com/en/promo-code.php",
       "source_url": "https://www.cloudways.com/en/promo-code.php",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "discount_pct": 40,
       "has_price": false
     },
@@ -98,7 +98,7 @@
       "summary": "Cloudways pricing starts at $11/month, with support for DigitalOcean, AWS, Google Cloud, Linode, and Vultr. Get 30% off for 3 months with promo code SAVE303.",
       "offer_url": "https://www.cloudways.com/en/pricing.php",
       "source_url": "https://www.cloudways.com/en/pricing.php",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "price": 9.99,
       "currency": "USD",
       "price_period": "month",
@@ -111,7 +111,7 @@
       "summary": "Save loads on hosting costs as our web hosting pricing calculator gives you a detailed comparison of the top hosting providers to help you pick the best one.",
       "offer_url": "https://www.cloudways.com/en/web-hosting-pricing-calculator.php",
       "source_url": "https://www.cloudways.com/en/web-hosting-pricing-calculator.php",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "price": 11.0,
       "currency": "USD",
       "price_period": "month",
@@ -124,7 +124,7 @@
       "summary": "Discover fast, secure, and reliable hosting at DreamHost. Choose Shared, VPS, or DreamPress plans with 24/7 support, 100% uptime, and a money-back guarantee!",
       "offer_url": "https://www.dreamhost.com/hosting/",
       "source_url": "https://www.dreamhost.com/hosting/",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "price": 2.89,
       "currency": "USD",
       "price_period": "month",
@@ -138,11 +138,11 @@
       "summary": "VPS hosting with full root access and unmetered bandwidth — no overage bills. Install an OS and run an app on AMD EPYC + NVMe servers you control.",
       "offer_url": "https://www.dreamhost.com/hosting/vps/",
       "source_url": "https://www.dreamhost.com/hosting/vps/",
-      "fetched_at": "2026-12-23T12:51:44Z",
-      "price": 8.99,
+      "fetched_at": "2026-12-23T22:23:57Z",
+      "price": 5.99,
       "currency": "USD",
       "price_period": "month",
-      "discount_pct": 43,
+      "discount_pct": 62,
       "has_price": true
     },
     {
@@ -155,7 +155,7 @@
       "price_period": "month",
       "offer_url": "https://www.vultr.com/pricing/",
       "source_url": "https://api.vultr.com/v2/plans",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "has_price": true
     },
     {
@@ -168,7 +168,7 @@
       "price_period": "month",
       "offer_url": "https://www.vultr.com/pricing/",
       "source_url": "https://api.vultr.com/v2/plans",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "has_price": true
     },
     {
@@ -181,7 +181,7 @@
       "price_period": "month",
       "offer_url": "https://www.vultr.com/pricing/",
       "source_url": "https://api.vultr.com/v2/plans",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "has_price": true
     },
     {
@@ -194,7 +194,7 @@
       "price_period": "month",
       "offer_url": "https://www.vultr.com/pricing/",
       "source_url": "https://api.vultr.com/v2/plans",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "has_price": true
     },
     {
@@ -207,7 +207,7 @@
       "price_period": "month",
       "offer_url": "https://www.vultr.com/pricing/",
       "source_url": "https://api.vultr.com/v2/plans",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "has_price": true
     },
     {
@@ -220,7 +220,7 @@
       "price_period": "month",
       "offer_url": "https://www.vultr.com/pricing/",
       "source_url": "https://api.vultr.com/v2/plans",
-      "fetched_at": "2026-12-23T12:51:44Z",
+      "fetched_at": "2026-12-23T22:23:57Z",
       "has_price": true
     }
   ],
